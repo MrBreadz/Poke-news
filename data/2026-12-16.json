@@ -1,7 +1,31 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:04:57.171139+00:00",
+  "generated_at": "2026-12-16T15:56:14.443209+00:00",
   "items": [
+    {
+      "id": "aea0ad2e1475",
+      "title_fr": "“Legend of the Silver Ocean” All 132 Cards Revealed from “Pocket!”",
+      "summary_fr": "Legend of the Silver Ocean featuring Lugia ex has just launched into Pokemon TCG Pocket! It is the second set of the new C block. The set contains 132 cards in total, which includes 88 main set cards and 44 secret rares...",
+      "category": "nouvelles_cartes",
+      "subcategories": [
+        "nouvelles_cartes"
+      ],
+      "source_name": "PokeBeach",
+      "source_url": "https://www.pokebeach.com/forums/threads/%E2%80%9Clegend-of-the-silver-ocean%E2%80%9D-all-132-cards-revealed-from-%E2%80%9Cpocket-%E2%80%9D.157206/",
+      "published_at": "2026-12-16T14:46:12+00:00",
+      "image_url": "https://www.pokebeach.com/news/2026/12/C2_114.jpg",
+      "score": 43,
+      "tags": [],
+      "extra": {
+        "weight": 5
+      },
+      "all_sources": [
+        {
+          "name": "PokeBeach",
+          "url": "https://www.pokebeach.com/forums/threads/%E2%80%9Clegend-of-the-silver-ocean%E2%80%9D-all-132-cards-revealed-from-%E2%80%9Cpocket-%E2%80%9D.157206/"
+        }
+      ]
+    },
     {
       "id": "b26a945a0711",
       "title_fr": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
@@ -14,7 +38,7 @@
       "source_url": "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app",
       "published_at": "2026-12-15T02:30:00+00:00",
       "image_url": "https://images.nintendolife.com/3284c79ebeed8/small.jpg",
-      "score": 46,
+      "score": 43,
       "tags": [
         "PSA"
       ],
@@ -38,9 +62,9 @@
       ],
       "source_name": "PokeBeach",
       "source_url": "https://www.pokebeach.com/forums/threads/%E2%80%9Cflowing-fists%E2%80%9D-preorders-now-live-on-pokemon-center.157198/",
-      "published_at": "2026-12-15T17:53:11+00:00",
+      "published_at": "2026-12-16T13:11:19+00:00",
       "image_url": "https://www.pokebeach.com/news/2026/11/Flowing-Fists-Pokemon-Center-Elite-Trainer-Box-copy.jpg",
-      "score": 30,
+      "score": 33,
       "tags": [],
       "extra": {
         "weight": 5
@@ -64,7 +88,7 @@
       "source_url": "https://www.pokebeach.com/forums/threads/china-enters-the-mega-era-with-%E2%80%9Csoaring-above-the-rest%E2%80%9D-set-featuring-exclusive-mega-mawile-ex.157186/",
       "published_at": "2026-12-15T17:58:09+00:00",
       "image_url": "https://www.pokebeach.com/news/2026/12/Mega-Mawile-ex-China-Exclusive.jpg",
-      "score": 30,
+      "score": 27,
       "tags": [],
       "extra": {
         "weight": 5
@@ -77,17 +101,17 @@
       ]
     },
     {
-      "id": "106620dd5a76",
-      "title_fr": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
-      "summary_fr": "Good news, Tenno. The team at Digital Extremes has put a lot of effort into the Switch versions of Warframe and the support continues this week with another significant update. The free-to-play has rolled out a new content update called ' Warframe: Tau ', and as part of this, it comes with some enhancements for the title on Switch 1&2.",
+      "id": "326c670af8e8",
+      "title_fr": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
+      "summary_fr": "Proposal is subject to regulatory approval. Saudi Arabia's Public Investment Fund has announced plans to launch Savvy Entertainment, a new media company that combines Savvy Games Group with Electronic Arts. The latter was acquired earlier this year by PIF, Silver Lake, and Affinity Partners, with the former holding a 93.4% stake.",
       "category": "nouvelles_cartes",
       "subcategories": [
         "nouvelles_cartes"
       ],
       "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
-      "published_at": "2026-12-16T00:30:00+00:00",
-      "image_url": "https://images.nintendolife.com/128bc7840d189/small.jpg",
+      "source_url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+      "published_at": "2026-12-16T14:30:00+00:00",
+      "image_url": "https://images.nintendolife.com/f704499193e4b/small.jpg",
       "score": 24,
       "tags": [],
       "extra": {
@@ -96,7 +120,79 @@
       "all_sources": [
         {
           "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support"
+          "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group"
+        }
+      ]
+    },
+    {
+      "id": "5b6bbec6aefb",
+      "title_fr": "Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?",
+      "summary_fr": "Open Sesame. We'd wager that most of you have a pretty good knowledge of Ocarina of Time at this point. We've all played through it in its various forms more times than we care to admit, but we have been surprised at just how many revelations everyone seems to be having when returning to it again on Switch 2.",
+      "category": "nouvelles_cartes",
+      "subcategories": [
+        "nouvelles_cartes"
+      ],
+      "source_name": "Nintendo Life Pokémon",
+      "source_url": "https://www.nintendolife.com/news/2026/12/random-did-you-know-this-hyrule-castle-gate-secret-in-ocarina-of-time",
+      "published_at": "2026-12-16T13:45:00+00:00",
+      "image_url": "https://images.nintendolife.com/7d74755ab3742/small.jpg",
+      "score": 24,
+      "tags": [],
+      "extra": {
+        "weight": 2
+      },
+      "all_sources": [
+        {
+          "name": "Nintendo Life Pokémon",
+          "url": "https://www.nintendolife.com/news/2026/12/random-did-you-know-this-hyrule-castle-gate-secret-in-ocarina-of-time"
+        }
+      ]
+    },
+    {
+      "id": "6cfa1497f6b5",
+      "title_fr": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
+      "summary_fr": "Staying Revenant. 2027 will see the return of Vanillaware to our beloved handhelds, and we are rather excited about it. The dev is remastering (again) Muramasa: Revenant Blades , and it has just released some new gameplay footage to get the hype train a-rolling.",
+      "category": "nouvelles_cartes",
+      "subcategories": [
+        "nouvelles_cartes"
+      ],
+      "source_name": "Nintendo Life Pokémon",
+      "source_url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage",
+      "published_at": "2026-12-16T12:30:00+00:00",
+      "image_url": "https://images.nintendolife.com/031933fe8352f/small.jpg",
+      "score": 24,
+      "tags": [],
+      "extra": {
+        "weight": 2
+      },
+      "all_sources": [
+        {
+          "name": "Nintendo Life Pokémon",
+          "url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage"
+        }
+      ]
+    },
+    {
+      "id": "cdd4e14fa65d",
+      "title_fr": "Guardians Of The Galaxy Update Improves Switch 2 Performance, Here Are The Patch Notes",
+      "summary_fr": "Encore! Eidos Montreal has released a fresh update for Marvel's Guardians of the Galaxy: Encore Edition , and it's all about improving the Switch 2 performance. As shared on the game's social media accounts yesterday, the Encore Edition has been bumped up to ver.",
+      "category": "nouvelles_cartes",
+      "subcategories": [
+        "nouvelles_cartes"
+      ],
+      "source_name": "Nintendo Life Pokémon",
+      "source_url": "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes",
+      "published_at": "2026-12-16T10:45:00+00:00",
+      "image_url": "https://images.nintendolife.com/80e74c29815fa/small.jpg",
+      "score": 24,
+      "tags": [],
+      "extra": {
+        "weight": 2
+      },
+      "all_sources": [
+        {
+          "name": "Nintendo Life Pokémon",
+          "url": "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes"
         }
       ]
     },
@@ -173,17 +269,17 @@
       ]
     },
     {
-      "id": "fb047b9a3c9c",
-      "title_fr": "CD Projekt Red Says It's \"Too Early\" To Talk About The Witcher 4 On Switch 2",
-      "summary_fr": "But doesn't rule it out. CD Projekt Red has claimed it is \"too early\" to talk about The Witcher 4 on Switch 2, but hasn't completely ruled out the possibility. This comes via an investor Q&A (thanks, Nintendo Everything ) in which Piotr Nielubowicz, CFO at the company, answered a question related to the success of Cyberpunk 2077: Ultimate Edition on Switch 2 and whether this has influenced CDPR's approach to The Witcher 4.",
+      "id": "3d41d3863950",
+      "title_fr": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
+      "summary_fr": "Vroom! Hamster's Arcade Archives has added another title to its growing line-up, and this one's a doozy. Available from 17th December 2026, Ridge Racer 2 will be playable on both Switch 1 and 2.",
       "category": "nouvelles_cartes",
       "subcategories": [
         "nouvelles_cartes"
       ],
       "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2",
-      "published_at": "2026-12-15T17:30:00+00:00",
-      "image_url": "https://images.nintendolife.com/702e3dac4c75b/small.jpg",
+      "source_url": "https://www.nintendolife.com/news/2026/12/arcade-archives-adds-a-namco-classic-with-ridge-racer-2",
+      "published_at": "2026-12-16T09:45:00+00:00",
+      "image_url": "https://images.nintendolife.com/031405a1d954a/small.jpg",
       "score": 21,
       "tags": [],
       "extra": {
@@ -192,127 +288,7 @@
       "all_sources": [
         {
           "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2"
-        }
-      ]
-    },
-    {
-      "id": "dc7fd9757e22",
-      "title_fr": "Vampire Survivors 'Biggus Discus' Update Is Now Live, Here Are The Full Patch Notes",
-      "summary_fr": "\"Final update\" also announced. Poncle has swept in at the last minute and has taken the award for 2026's best update title, as it has today launched the 'Biggus Discus' update in Vampire Survivors . This is quite a big one, adding custom characters, new relics, an extra stage, new playable characters, fresh weapons and much more.",
-      "category": "nouvelles_cartes",
-      "subcategories": [
-        "nouvelles_cartes"
-      ],
-      "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/vampire-survivors-biggus-discus-update-is-now-live-here-are-the-full-patch-notes",
-      "published_at": "2026-12-15T16:45:00+00:00",
-      "image_url": "https://images.nintendolife.com/0860f4c287e21/small.jpg",
-      "score": 21,
-      "tags": [],
-      "extra": {
-        "weight": 2
-      },
-      "all_sources": [
-        {
-          "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/vampire-survivors-biggus-discus-update-is-now-live-here-are-the-full-patch-notes"
-        }
-      ]
-    },
-    {
-      "id": "a98b8c5e20c1",
-      "title_fr": "There Are No Nintendo GOTY Nominations At This Year's New York Game Awards",
-      "summary_fr": "But it lands noms in other categories. The New York Game Awards has released its full list of nominations for this year's ceremony, adding in three brand new categories to boot. The new categories are Best Horror Game, Best Multiplayer Game, and Best Supporting Actor in a Game (erm, where's Nick Apostolides?!).",
-      "category": "nouvelles_cartes",
-      "subcategories": [
-        "nouvelles_cartes"
-      ],
-      "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/there-are-no-nintendo-goty-nominations-at-this-years-new-york-game-awards",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "image_url": "https://images.nintendolife.com/15020079a8ce3/small.jpg",
-      "score": 21,
-      "tags": [],
-      "extra": {
-        "weight": 2
-      },
-      "all_sources": [
-        {
-          "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/there-are-no-nintendo-goty-nominations-at-this-years-new-york-game-awards"
-        }
-      ]
-    },
-    {
-      "id": "880555f998b2",
-      "title_fr": "Nintendo Today! App Is Getting A Huge Refresh Later This Week",
-      "summary_fr": "View previously-released content in one place. Nintendo has announced that the Nintendo Today! app will be updated on 16th December 2026 , bringing a pretty huge refresh to the experience via Version 5.0 .",
-      "category": "nouvelles_cartes",
-      "subcategories": [
-        "nouvelles_cartes"
-      ],
-      "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week",
-      "published_at": "2026-12-15T14:30:00+00:00",
-      "image_url": "https://images.nintendolife.com/b96a9b48ab6ec/small.jpg",
-      "score": 21,
-      "tags": [],
-      "extra": {
-        "weight": 2
-      },
-      "all_sources": [
-        {
-          "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week"
-        }
-      ]
-    },
-    {
-      "id": "148108e8d39f",
-      "title_fr": "Metroid Ravenous Nintendo Direct January 2027 - Time, Date, How To Watch",
-      "summary_fr": "Ravenous for info? That's right, the next game-specific Direct is right around the corner. Nintendo is treating Metroid Ravenous to a Direct show all of its own, and below, we have all the info you need to make the most of the showcase.",
-      "category": "nouvelles_cartes",
-      "subcategories": [
-        "nouvelles_cartes"
-      ],
-      "source_name": "Nintendo Life Pokémon",
-      "source_url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
-      "published_at": "2026-12-15T13:52:00+00:00",
-      "image_url": "https://images.nintendolife.com/fd8596cd95b9b/small.jpg",
-      "score": 21,
-      "tags": [],
-      "extra": {
-        "weight": 2
-      },
-      "all_sources": [
-        {
-          "name": "Nintendo Life Pokémon",
-          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch"
-        }
-      ]
-    },
-    {
-      "id": "22c53593d17d",
-      "title_fr": "Pokémon GO - Winter Marathon: Warming Up",
-      "summary_fr": "Warm up for a new year of adventure during Winter Marathon: Warming Up as Shiny Clobbopus makes its debut in Pokémon GO! The event takes place from January 5th, 2026 at 10:00 a.m. to January 11th,...",
-      "category": "nouvelles_cartes",
-      "subcategories": [
-        "nouvelles_cartes"
-      ],
-      "source_name": "PocketMonsters",
-      "source_url": "https://pocketmonsters.net/news/9811",
-      "published_at": "2026-12-15T21:46:29+00:00",
-      "image_url": "//media.pocketmonsters.net/news/9811/marathon.jpg/t/700.png",
-      "score": 19,
-      "tags": [],
-      "extra": {
-        "weight": 3
-      },
-      "all_sources": [
-        {
-          "name": "PocketMonsters",
-          "url": "https://pocketmonsters.net/news/9811"
+          "url": "https://www.nintendolife.com/news/2026/12/arcade-archives-adds-a-namco-classic-with-ridge-racer-2"
         }
       ]
     },
@@ -326,7 +302,7 @@
       ],
       "source_name": "TCGdex",
       "source_url": "https://www.tcgdex.net/fr/sets/me04",
-      "published_at": "2026-12-16T01:04:56.707795+00:00",
+      "published_at": "2026-12-16T15:56:13.569261+00:00",
       "image_url": "https://assets.tcgdex.net/fr/me04/logo.png",
       "score": 19,
       "tags": [],
@@ -352,7 +328,7 @@
       ],
       "source_name": "TCGdex",
       "source_url": "https://www.tcgdex.net/fr/sets/me05",
-      "published_at": "2026-12-16T01:04:56.707829+00:00",
+      "published_at": "2026-12-16T15:56:13.569297+00:00",
       "image_url": "https://assets.tcgdex.net/fr/me05/logo.png",
       "score": 19,
       "tags": [],
@@ -378,7 +354,7 @@
       ],
       "source_name": "TCGdex",
       "source_url": "https://www.tcgdex.net/fr/sets/30th",
-      "published_at": "2026-12-16T01:04:56.707838+00:00",
+      "published_at": "2026-12-16T15:56:13.569308+00:00",
       "image_url": "https://assets.tcgdex.net/fr/30th/logo.png",
       "score": 19,
       "tags": [],
@@ -395,6 +371,32 @@
         {
           "name": "TCGdex",
           "url": "https://www.tcgdex.net/fr/sets/30th-c"
+        }
+      ]
+    },
+    {
+      "id": "5261763821fc",
+      "title_fr": "Set TCG : Règne Delta",
+      "summary_fr": "Set Règne Delta — 141 cartes. Sorti le .",
+      "category": "nouvelles_cartes",
+      "subcategories": [
+        "nouvelles_cartes"
+      ],
+      "source_name": "TCGdex",
+      "source_url": "https://www.tcgdex.net/fr/sets/me06",
+      "published_at": "2026-12-16T15:56:13.569322+00:00",
+      "image_url": "https://assets.tcgdex.net/fr/me06/logo.png",
+      "score": 19,
+      "tags": [],
+      "extra": {
+        "weight": 3,
+        "set_id": "me06",
+        "card_count": 141
+      },
+      "all_sources": [
+        {
+          "name": "TCGdex",
+          "url": "https://www.tcgdex.net/fr/sets/me06"
         }
       ]
     }
